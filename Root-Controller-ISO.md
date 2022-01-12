@@ -1,7 +1,9 @@
-Welcome to the ESP32-GRBL-Root-Controller wiki!
+Welcome to the Root-Controller wiki!
 
 # About
-At its core the Root controller is a ESP32 GRBL isolated motion controller (FluidNC). What makes this controller different is the focus of providing isolated inputs, outputs (Steppers are done via external opto isolated drivers), USB, Relays, MOSFETs and RS485, for all those heavy duty CNC machine.
+At its core the Root controller is a ESP32 GRBL isolated motion controller (FluidNC). What makes this controller different is the focus of providing isolated IO to the CNC controller. The controller is designed to accommodate a wide range of operating conditions and machines, to provide ultimate flexibilty (its not just a Root CNC Controller).
+
+The controller is designed to isolate the key area of the design to mintage any nuisance issues when opperating in a electrically noisey environment. The design isolates the following areas from one another. Steppers driver outputs (acheived by using externally opto isolated drivers), USB, Relays, MOSFETs and RS485. Perfectly suited for the larger CNC machines. 
 
 ## Key features 
 1. 6 axis motion control (Axis ganging can be done via software)
