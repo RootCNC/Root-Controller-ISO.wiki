@@ -48,3 +48,19 @@ This section is denoted by V_RS and 0V_RS respectively for the Power in and 0V f
 
 * (1) Maximum Continuous Working Voltage
 * (2) RS485 does not contain a bus termination resistor - place provisioned. The Isolating RS485 has internal thresholds to detect logic levels. 
+
+# Digital Output
+Isolation is achieved by used Opto-Isolated Stepper motor drivers
+
+|**Parameter**|**Min**|**Typ**|**Max**|**Unit**|
+|--|--|--|--|--|
+|Vout (Root controller derived supply)|4.95|5|5.05|V
+|Output current|||150|mA
+|IOH High-level output current (*1)|||25|mA
+|IOL Low-level output current (*1)|||25|mA
+|VOH High-level output voltage (*2)|3.8|||V
+|VOL Low-level output voltage (*3)|||0.55|V
+
+-   (*1) This parameter max the Root CNC controller extremely well suited to drive opto-isolated stepper motor drivers (special sauce)
+-   (*2) – Over full operating specification and at max current draw (-32mA)
+-   (*3) – Over full operating specification and at max current draw (32mA)
