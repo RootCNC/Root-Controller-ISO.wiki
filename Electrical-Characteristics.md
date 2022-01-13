@@ -74,3 +74,26 @@ The Root Controller provides three MOSFET controller switches. These switches ha
 |Current (Fuse Protected) (*1)|0.001  ||(*2)|A|
 * (1) Current is dependant of the peripherals you connect to the controller
 * (2) Controller has an internal fuse - Rating is TBD
+
+# Relay 
+The Root controller has three NO relays (the Normally closed Pole is not accessible). These are design to allow the user to switch large main powered loads, such as Dust extraction, compressors and even lighting.
+| **Parameter** | **Min** | **Typ** | **Max** |**Unit**|
+|--|--|--|--|--|
+| Switch Voltage DC| ||300|V|
+| Switch Voltage AC| ||440|V|
+|Contact Resistance|||100|mOhm|
+|Switch Current (Resistive Load)|||12|A|
+|Max Switch Power|||3000|VA|
+|Endurance (Switch Cycles)|||1x10^7||
+
+# USB
+The USB port on the Root controller is a Type-C 2.0 UFP. This port is also isolated with the `0V`
+
+| **Parameter** | **Min** | **Typ** | **Max** |**Unit**|
+|--|--|--|--|--|
+| Voltage (`V_USB` to `0V_USB`) |4.5 |5|5.5|V|
+| Current| 5|8|10|mA|
+| Data Rate| ||12|Mbps|
+|DC Basic Isolation  |||849|V|
+|AC Bipolar Basic Isolation  |||849|V|
+|AC Unipolar Basic Isolation  |||560|V|
