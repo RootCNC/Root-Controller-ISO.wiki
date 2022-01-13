@@ -3,7 +3,8 @@ This section is split up into the isolation zones of the controller
 
 ## Primary PSU
 ### PSU
-This is denoted a "V" and "0V_V" for supply and return respectively on the case sticker 
+This is denoted a "V" and "0V_V" for supply and return respectively on the case sticker.
+Power is applied through its own dedicated fused port. 
 
 | **Parameter** | **Min** | **Typ** | **Max** |**Unit**|
 |--|--|--|--|--|
@@ -26,3 +27,24 @@ The Input are arranged to accept either an Open-Collector/ Open-Drain switch or 
 |  |V = 36V ||8.9||mA|
 
 * (1) Over full operating conditions 
+# RS485 
+This section is denoted by V_RS and 0V_RS respectively for the Power in and 0V for the isolated RS485 port. 
+
+| **Parameter** | **Min** | **Typ** | **Max** |**Unit**|
+|--|--|--|--|--|
+| Vin (V_RS wrt 0V_RS) | 8.1 |12|36|V|
+|Current Draw |  |1.6|2|mA|
+|Basic DC Isolation  [V_RS vs 0V]| ||1.517|KV
+|Reinforced DC Insulation  [V_RS vs 0V] (*1)| ||0.757|KV
+|Basic bipolar AC Isolation  [V_RS vs 0V] (*1)| ||565|V
+|Reinforced bipolar AC Insulation  [V_RS vs 0V] (*1)| ||565|V
+|Differential Input Threshold Voltage, Vth|-200 |-125|-30|mV
+|Input Hysteresis|| 20|| mV
+|Input Resistance (A, B) (*2) |96 |150|| kΩ
+|Output High Voltage|4.6|4.9||V
+|Output Low Voltage||0.1|0.4|V
+|Output Short-Circuit Current| 7| |85| mA
+|ESD Rating (A,B)||HMB (+/-2KV)
+
+* (1) Maximum Continuous Working Voltage
+* (2) RS485 does not contain a bus termination resistor - place provisioned. The Isolating RS485 has internal thresholds to detect logic levels. 
